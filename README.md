@@ -1,0 +1,2 @@
+# IA
+Heuristica/Exhaustiva
